@@ -1,0 +1,29 @@
+/* @theme my-theme */
+
+:root {
+  --color-accent: #4b2e83; /* UW purple */
+  --font-main: "Open Sans", "Helvetica Neue", sans-serif;
+  --font-mono: "Fira Code", monospace;
+}
+
+section {
+  background-color: #ffffff;
+  color: #111;
+  font-family: var(--font-main);
+  font-size: 28px;
+  padding: 2em;
+}
+
+h1, h2 {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+section::after {
+  content: "Julian Reis — University of Washington";
+  position: absolute;
+  bottom: 10px;
+  left: 40px;
+  font-size: 18px;
+  opacity: 0.6;
+}

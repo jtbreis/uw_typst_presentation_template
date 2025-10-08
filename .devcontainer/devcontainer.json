@@ -1,12 +1,26 @@
 {
-	"name": "Typst Dev Container",
-  	"build": {
-    	"dockerfile": "Dockerfile"
-  	},	
-	"features": {
-	    "ghcr.io/michidk/devcontainers-features/typst:1": {}
-	},
-	"mounts": [
-		"source=${localEnv:HOME}/.ssh,target=/home/vscode/.ssh,type=bind,consistency=cached"
-	]
+  "name": "Marp Slides",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "forwardPorts": [37717],
+  "postCreateCommand": "npm install -g @marp-team/marp-cli",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "marp-team.marp-vscode",
+        "yzhang.markdown-all-in-one"
+      ]
+    }
+  },
+  "portsAttributes": {
+    "37717": {
+      "label": "Marp Preview",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "mounts": [
+    "source=${localWorkspaceFolder}/videos,target=/workspace/videos,type=bind",
+    "source=${env:HOME}/.ssh,target=/home/node/.ssh,type=bind,consistency=cached"
+  ]
 }
