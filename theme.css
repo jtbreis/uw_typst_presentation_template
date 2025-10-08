@@ -2,14 +2,20 @@
 
 :root {
   --color-accent: #4b2e83; /* UW purple */
-  --font-main: "Open Sans", "Helvetica Neue", sans-serif;
+  --font-main: "Encode Sans", "Helvetica Neue", sans-serif;
   --font-mono: "Fira Code", monospace;
+}
+
+@font-face {
+  font-family: "Encode Sans Black";
+  src: url("fonts/Encode_Sans/static/EncodeSans-Black.ttf") format("truetype");
+  font-weight: 900;
 }
 
 section {
   background-color: #ffffff;
   color: #111;
-  font-family: var(--font-main);
+  font-family: "Encode Sans Black";
   font-size: 28px;
   padding: 2em;
 }
