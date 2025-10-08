@@ -25,6 +25,14 @@ h1, h2 {
   font-weight: 700;
 }
 
+section.opening {
+  position: relative;
+  text-align: center;
+  font-size: 87px;
+  font-family: "Encode Sans Black";
+  color: var(--color-accent);
+}
+
 section::after {
   content: "Julian Reis — University of Washington";
   position: absolute;
