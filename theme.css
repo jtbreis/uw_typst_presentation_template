@@ -1,4 +1,4 @@
-/* @theme my-theme */
+/* @theme uwtheme */
 
 :root {
   --color-accent: #4b2e83; /* UW purple */
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: "Encode Sans Black";
-  src: url("fonts/Encode_Sans/static/EncodeSans-Black.ttf") format("truetype");
+  src: url("marp_uw_presentation_template/fonts/Encode_Sans/static/EncodeSans-Black.ttf") format("truetype");
   font-weight: 900;
 }
 
@@ -34,10 +34,16 @@ section.opening {
 }
 
 section::after {
-  content: "Julian Reis — University of Washington";
+  content: "";
   position: absolute;
-  bottom: 10px;
-  left: 40px;
-  font-size: 18px;
-  opacity: 0.6;
+  top: 0px;
+  bottom: auto;
+  right: 10px;
+  width: 80px;             /* desired logo width */
+  height: 40px;            /* desired logo height */
+  background-image: url('marp_uw_presentation_template/UW_logos/W-Logo_Purple.svg');
+  background-size: contain; /* scale proportionally to fit the box */
+  background-repeat: no-repeat;
+  background-position: center;
+  z-index: 10;
 }
